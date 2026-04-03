@@ -1,0 +1,158 @@
+ # 1 - masala
+
+import multiprocessing
+#
+# def sum_digits(i):
+#     result = sum(int(digit) for digit in str(i))
+#     print(f"javob: {i}")
+#
+# if __name__ == "__main__":
+#     p = multiprocessing.Process(target=sum_digits, args=(100,))
+#     p.start()
+#     p.join()
+#
+# # 2 - masala
+# #
+# def format_seconds(ss):
+#     k = ss // 86400
+#     c = (ss % 86400) // 3600
+#     m = (ss % 3600) // 60
+#     s = ss % 60
+#     print(f"{ss} sekund = {k} kun, {c} soat, {m} minut, {s} sekund")
+#
+# if __name__ == "__main__":
+#     p = multiprocessing.Process(target=format_seconds, args=(10000,))
+#     p.start()
+#     p.join()
+#
+#
+# # 3 - masala
+# def vk(valeu):
+#     rp = [name.capitalize() for name in valeu]
+#     print(f"javob: {rp}")
+#
+# if __name__ == "__main__":
+#     names = ['alfred', 'tabitha', 'william', 'arla']
+#     p = multiprocessing.Process(target=vk, args=(names,))
+#     p.start()
+#     p.join()
+
+#
+# # 4 - masala
+#
+# def rpp(vk):
+#     rp = [s for s in vk if s > 75]
+#     print(f"javob: {rp}")
+#
+# if __name__ == "__main__":
+#     scores = [66, 90, 68, 59, 76, 60, 88, 74, 81, 65]
+#     p = multiprocessing.Process(target=rpp(), args=(scores,))
+#     p.start()
+#     p.join()
+#
+# # 5 - masala
+# def rpp(words):
+#     rp = [w for w in words if w.lower() == w.lower()[::-1]]
+#     print(f"javob: {rp}")
+#
+# if __name__ == "__main__":
+#     words = ['Anna', 'Alexey', 'Alla', 'Kazak', 'Dom']
+#     p = multiprocessing.Process(target=rpp, args=(words,))
+#     p.start()
+#     p.join()
+#
+# # 6 - masala
+#
+# def replace_e(text):
+#     new = list(text)
+#     i = 0
+#     while i < len(new):
+#         if new[i].lower() == 'e':
+#             new[i] = '3'
+#         i += 1
+#     print(f"javob: {''.join(new)}")
+#
+# if __name__ == "__main__":
+#     p = multiprocessing.Process(target=replace_e, args=("elementary",))
+#     p.start()
+#     p.join()
+#
+# # 7 - masala
+#
+# def rpp(n):
+#     if n == 1:
+#         return 1
+#     return n + rpp(n - 1)
+#
+# def tk(n):
+#     rp = rpp(n)
+#     print(f"1 dan {n} gacha yig'indi: {rp}")
+#
+# if __name__ == "__main__":
+#     p1 = multiprocessing.Process(target=tk, args=(10,))
+#     p1.start()
+#     p1.join()
+# #
+# # 8 - masala
+# def fk(n):
+#     if n == 0 or n == 1:
+#         return 1
+#     return n * fk(n - 1)
+#
+# def tfk(n):
+#     rp = fk(n)
+#     print(f"javob: {n}!= {rp}")
+#
+# if __name__ == "__main__":
+#     p2 = multiprocessing.Process(target=tfk, args=(10,))
+#     p2.start()
+#     p2.join()
+#
+# # 9 - masala
+# def tt(num):
+#     if num == 0:
+#         return 0
+#     return (num % 10) + tt(num // 10)
+#
+# def td(vk):
+#     rp = tt(vk)
+#     print(f"{vk} ning raqamlari qoshmasi: {rp}")
+#
+# if __name__ == "__main__":
+#     p3 = multiprocessing.Process(target=td, args=(500,))
+#     p3.start()
+#     p3.join()
+#
+# # 10 - masala
+# def pt(n):
+#     if n == 0:
+#         return
+#     pt(n - 1)
+#     print(n, end=" ")
+#
+# def tp1(n):
+#     print(f"1 dan {n} gachaaa: ", end="")
+#     tp1(n)
+#     print()
+#
+# if __name__ == "__main__":
+#     p4 = multiprocessing.Process(target=tp1, args=(10,))
+#     p4.start()
+#     p4.join()
+#
+# # 11 - masala
+# def pt1(vk):
+#     if vk == 0:
+#         return
+#     print(vk, end=" ")
+#     pt1(vk - 1)
+# 
+# def tpt1(n):
+#     print(f"{n} dan 1 gacha: ", end="")
+#     tpt1(n)
+#     print()
+# 
+# if __name__ == "__main__":
+#     p5 = multiprocessing.Process(target=tpt1, args=(7,))
+#     p5.start()
+#     p5.join()
